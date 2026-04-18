@@ -123,7 +123,7 @@ def main():
     api_key = env.get("EVOLUTION_API_KEY", "")
     instance = env.get("EVOLUTION_INSTANCE", "agente")
     base_url = "http://localhost:8080"
-    webhook_url = "http://agent:3000/webhook"
+    webhook_url = "http://app:3000/webhook"
 
     if not api_key:
         print("ERRO: EVOLUTION_API_KEY não definida no .env")
